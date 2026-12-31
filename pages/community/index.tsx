@@ -7,7 +7,7 @@ const Community: NextPage = () => {
   const [title, setTitle] = useState<string>("Hi");
   return (
     <div>
-      Community{" "}
+      Community
       <button onClick={() => alert("Hi MIT")} style={{ margin: "15px" }}>
         PressIt
       </button>

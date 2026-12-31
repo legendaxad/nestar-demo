@@ -5,14 +5,22 @@ import { NextPage } from "next";
 const Home: NextPage = () => {
   return (
     <>
-      <Container>
+      <Stack>
         <Stack flexDirection={"column"}>
-          <Box>P Properties</Box>
-          <Box>T Agents</Box>
-          <Box>T Properties</Box>
-          <Box>Events</Box>
+          <Stack>
+            <Stack className="container">Popular Properties</Stack>
+          </Stack>
+          <Stack>
+            <Stack className="container">Top Agents</Stack>
+          </Stack>
+          <Stack>
+            <Stack className="container">Top Properties</Stack>
+          </Stack>
+          <Stack>
+            <Stack className="container">Events</Stack>
+          </Stack>
         </Stack>
-      </Container>
+      </Stack>
     </>
   );
 };
